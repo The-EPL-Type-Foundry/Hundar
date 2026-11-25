@@ -51,15 +51,15 @@ This font repository structure is inspired by [Unified Font Repository v0.3](htt
 
 This project has been supported by the following people (to whom I'm immensely grateful!):
 - Alyssa Renata
+- Eli Heuer
+- Estelle
 - Esther H.
+- gatesvp
+- golra
+- Hal Motley
 - Isaac Elenbaas
 - Jayanth
-- golra
-- Will
 - shiny
-- Hal Motley
-- gatesvp
-- Estelle
-- Eli Heuer
-- Luigi Mario
+- Tim Gadanidis
+- Will
 - And anonymous supporters
